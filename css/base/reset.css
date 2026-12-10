@@ -1,0 +1,61 @@
+/* ==========================================================================
+   Reset and global styles
+   ========================================================================== */
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--header-offset);
+  overflow-x: clip;
+  scrollbar-width: thin;
+  scrollbar-color: var(--peach) var(--night);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16.5px/1.6 var(--font-body);
+  overflow-x: clip;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Visible keyboard focus */
+.btn:focus-visible,
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--peach);
+  outline-offset: 3px;
+}
+
+/* Scrollbar (WebKit/Blink) */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--night);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--peach);
+  border-radius: 999px;
+  border: 2px solid var(--night);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--beige);
+}

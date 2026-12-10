@@ -1,0 +1,19 @@
+/* ==========================================================================
+   Chips (tech tags)
+   ========================================================================== */
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+}
+
+.chip {
+  font-size: 13px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #ffffff12;
+  border: 1px solid #ffffff26;
+}

@@ -1,0 +1,140 @@
+/* ==========================================================================
+   Layout: sections, bands, containers, shapes and decorations
+   ========================================================================== */
+
+/* Full-width band with vertical and side padding */
+.band {
+  padding-block: clamp(72px, 7vw, 96px);
+  padding-inline: var(--gutter);
+}
+
+/* Centered container */
+.wrap {
+  max-width: var(--container);
+  margin: 0 auto;
+}
+
+/* --------------------------------------------------------------------------
+   Sections with background color and optional decorations
+   -------------------------------------------------------------------------- */
+.sec {
+  position: relative;
+  background: var(--to);
+  overflow-x: clip;
+}
+
+.sec--light {
+  --to: var(--beige);
+}
+.sec--dark {
+  --to: var(--bg);
+}
+.sec--night {
+  --to: var(--night);
+}
+
+.sec > .wrap,
+.hero > .wrap {
+  position: relative;
+  z-index: 1;
+}
+
+/* --------------------------------------------------------------------------
+   SVG shapes
+   Files in assets/images/shapes/ are used as masks: the file sets the shape,
+   the CSS background sets the color.
+   -------------------------------------------------------------------------- */
+
+/* Rough edge overlapping the previous section */
+.sec::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: -26px;
+  width: 100%;
+  height: 46px;
+  background: var(--to);
+  mask: url('../../assets/images/shapes/edge.svg') center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   Decorations behind the content, positioned in each section's CSS.
+   Two-color shapes use ::before (fill) and ::after (outline).
+   -------------------------------------------------------------------------- */
+.deco {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+  --blob-fill: var(--sand);
+  --blob-line: var(--clay);
+}
+
+.deco--cluster::before,
+.deco--cluster::after,
+.deco--corner::before,
+.deco--corner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+/* Blob cluster */
+.deco--cluster {
+  width: clamp(150px, 18vw, 240px);
+  aspect-ratio: 600 / 620;
+}
+
+.deco--cluster::before {
+  background: var(--blob-fill);
+  mask: url('../../assets/images/shapes/cluster-fill.svg') center / 100% 100% no-repeat;
+}
+
+.deco--cluster::after {
+  background: var(--blob-line);
+  mask: url('../../assets/images/shapes/cluster-line.svg') center / 100% 100% no-repeat;
+}
+
+/* Corner shape */
+.deco--corner {
+  --c1: var(--beige2);
+  --c2: var(--peach);
+  width: clamp(130px, 15vw, 200px);
+  height: clamp(173px, 20vw, 266px);
+}
+
+/* The viewBox has 7 units of padding above and below (344 = 330 + 14) so the
+   round line caps aren't clipped; the layers grow by the same 7 / 330. */
+.deco--corner::before,
+.deco--corner::after {
+  inset: -2.121% 0;
+}
+
+.deco--corner::before {
+  background: var(--c1);
+  mask: url('../../assets/images/shapes/corner-fill.svg') center / 100% 100% no-repeat;
+}
+
+.deco--corner::after {
+  background: var(--c2);
+  mask: url('../../assets/images/shapes/corner-line.svg') center / 100% 100% no-repeat;
+}
+
+/* Pebble */
+.deco--pebble {
+  width: clamp(40px, 4.5vw, 64px);
+  aspect-ratio: 375 / 369;
+  background: var(--blob-fill);
+  mask: url('../../assets/images/shapes/blob-pebble.svg') center / 100% 100% no-repeat;
+}
+
+/* A darker fill so blobs stand out on light sections */
+.sec--light .deco {
+  --blob-fill: var(--sand-deep);
+}
+
+@media (max-width: 600px) {
+  .deco--hide-mobile {
+    display: none;
+  }
+}
