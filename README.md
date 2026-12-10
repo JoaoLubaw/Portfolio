@@ -6,7 +6,8 @@ Site pessoal estático (HTML, CSS e JavaScript puros, sem etapa de build), bilí
 
 ```
 index.html                 estrutura da página (sem estilos nem lógica inline)
-assets/images/             foto (WebP 1x/2x) e ícones (favicon, apple-touch-icon)
+robots.txt, sitemap.xml    orientações para buscadores (domínio: joaolubawaski.com.br)
+assets/images/             foto (WebP 1x/2x), ícones e og-image.jpg (prévia de links)
   shapes/                  formas SVG: manchas, pincelada, bordas, cantos
 assets/cv/                 currículos em PDF (PT e EN)
 
@@ -70,6 +71,14 @@ Os arquivos de `assets/images/shapes/` são usados como **máscara CSS**
   `preserveAspectRatio="none"` na tag `<svg>`.
 - Tudo o que sair do `viewBox` é cortado: deixe uma folga se a forma tiver
   contorno grosso.
+
+## SEO e prévia de links
+
+O `<head>` tem título, descrição, `canonical` e as tags Open Graph, que geram a
+prévia com foto ao colar o link no LinkedIn ou WhatsApp. Ao mudar o domínio,
+atualize os endereços no `<head>`, em `robots.txt` e em `sitemap.xml`. A imagem
+`assets/images/og-image.jpg` (1200×630) é uma captura do hero: refaça-a se ele
+mudar.
 
 ## Formatação
 
