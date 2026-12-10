@@ -1,0 +1,60 @@
+/* ==========================================================================
+   Tech: chip groups with a "see all" toggle
+   ========================================================================== */
+
+/* Decorations */
+.tech .deco--pebble {
+  left: 3vw;
+  top: 24px;
+  transform: rotate(120deg);
+}
+
+.stack {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 26px;
+}
+
+.stack .group[hidden] {
+  display: none;
+}
+
+.group h3 {
+  font: 600 30px/1.15 var(--font-script);
+  color: var(--peach);
+  margin: 0 0 10px;
+}
+
+.group .chips span {
+  font-size: 15px;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: #ffffff12;
+  border: 1px solid #ffffff22;
+}
+
+/* "See all" / "See less" toggle */
+.more {
+  margin-top: 22px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 2px solid var(--beige);
+  background: transparent;
+  color: var(--ink);
+  font: 700 15px var(--font-ui);
+  cursor: pointer;
+}
+
+.more:hover {
+  background: var(--beige);
+  color: var(--dark);
+}
+
+@media (max-width: 820px) {
+  .stack {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

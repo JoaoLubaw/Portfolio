@@ -1,0 +1,43 @@
+/* ==========================================================================
+   Design tokens
+   A brown poster with beige brush strokes, hand lettering and moss-green
+   notes (taken from the photo).
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* Colors */
+  --bg: #3f2b27; /* main background */
+  --beige: #efd7b8; /* light sections */
+  --beige2: #e2c29d;
+  --peach: #f2b79e; /* accents, focus, hover */
+  --moss: #5b7247; /* cards and highlights */
+  --brick: #9b4a45; /* lettering on light backgrounds */
+  --night: #2a1c19; /* contact and footer */
+  --ink: #f8ede1; /* text on dark */
+  --dark: #1d1311; /* text on light */
+  --muted: #d9c3ad;
+  --paper: #fff8ee;
+
+  /* Hero brush stroke */
+  --brush: #edceab;
+
+  /* Decorative blobs */
+  --sand: #e3c5a5; /* fill */
+  --sand-deep: #cfb08f; /* fill on light sections */
+  --clay: #b08963; /* outline */
+
+  /* Typography */
+  --font-body: 'Mulish', system-ui, sans-serif;
+  --font-ui: 'Mulish', sans-serif; /* controls: no system-ui fallback, so arrows match */
+  --font-display: 'League Spartan', sans-serif;
+  --font-script: 'Caveat', cursive;
+  --font-signature: 'Sedgwick Ave', cursive;
+  --font-serif: 'Lora', Georgia, serif;
+
+  /* Layout */
+  --gutter: max(5vw, 16px);
+  --container: 1180px;
+  --header-offset: 72px;
+}

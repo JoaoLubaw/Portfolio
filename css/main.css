@@ -1,0 +1,25 @@
+/* ==========================================================================
+   CSS entry point. Import order matters (it defines the cascade):
+   base -> shared components -> sections, in page order.
+   ========================================================================== */
+
+/* Base */
+@import url('base/variables.css');
+@import url('base/reset.css');
+@import url('base/typography.css');
+@import url('base/layout.css');
+@import url('base/animations.css');
+
+/* Components */
+@import url('components/button.css');
+@import url('components/chips.css');
+
+/* Sections */
+@import url('sections/header.css');
+@import url('sections/hero.css');
+@import url('sections/about.css');
+@import url('sections/experience.css');
+@import url('sections/projects.css');
+@import url('sections/tech.css');
+@import url('sections/writing.css');
+@import url('sections/contact.css');

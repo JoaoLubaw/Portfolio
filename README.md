@@ -1,46 +1,83 @@
-# Getting Started with Create React App
+# Portfólio — João Lubawaski
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Site pessoal estático (HTML, CSS e JavaScript puros, sem etapa de build), bilíngue (PT/EN).
 
-## Available Scripts
+## Estrutura
 
-In the project directory, you can run:
+```
+index.html                 estrutura da página (sem estilos nem lógica inline)
+assets/images/             foto (WebP 1x/2x) e ícones (favicon, apple-touch-icon)
+  shapes/                  formas SVG: manchas, pincelada, bordas, cantos
+assets/cv/                 currículos em PDF (PT e EN)
 
-### `npm start`
+css/
+  main.css                 ponto de entrada: importa tudo na ordem certa
+  base/                    tokens (cores, fontes), reset, tipografia, layout, animações
+  components/              peças reutilizáveis (botões, chips)
+  sections/                um arquivo por seção da página
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+js/
+  main.js                  ponto de entrada: estado, renderização e eventos
+  i18n/                    textos da interface: pt-BR.js e en.js
+  data/                    conteúdo estruturado (projetos, experiência...)
+  core/                    utilitários de DOM, i18n e restauração de rolagem
+  sections/                templates que transformam os dados em HTML
+  components/              comportamentos: cabeçalho, carrossel, arraste, revelação ao rolar
+```
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Onde editar o conteúdo
 
-### `npm test`
+| Quero mudar...                         | Arquivo                     |
+| -------------------------------------- | --------------------------- |
+| Textos fixos (hero, sobre, contato...) | `js/i18n/pt-BR.js` e `js/i18n/en.js` |
+| Projetos                               | `js/data/projects.js`       |
+| Experiência e formação                 | `js/data/experience.js`     |
+| Tecnologias                            | `js/data/tech.js`           |
+| Poemas da seção "Escritos" (só em PT)  | `js/data/poems.js`          |
+| Cores e fontes                         | `css/base/variables.css`    |
+| Formas (manchas, pincelada, bordas)    | `assets/images/shapes/*.svg` |
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Textos e traduções
 
-### `npm run build`
+Os textos ficam **só** em `js/i18n/`. O `index.html` não tem texto traduzível,
+apenas a chave de cada um, para não existirem duas cópias que se desencontram:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```html
+<h2 data-i18n="about.title"></h2>                         <!-- conteúdo -->
+<button data-i18n-label="a11y.prev">←</button>             <!-- aria-label -->
+<a data-i18n="hero.cv" data-i18n-href="hero.cvFile"></a>   <!-- endereço do link -->
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+A chave precisa existir em `pt-BR.js` e em `en.js`. Se faltar em um idioma, o
+site usa o português e avisa no console do navegador.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Projetos, experiência e tecnologias guardam `pt` e `en` lado a lado no próprio
+item, para não esquecer de traduzir ao adicionar um novo. Os poemas ficam só em
+português, nas duas versões; o texto da seção em inglês avisa isso.
 
-### `npm run eject`
+Enquanto o JavaScript não aplica os textos, a página fica invisível (por uma
+fração de segundo em conexões lentas), para ninguém ver o menu vazio. Veja o
+começo de `css/base/animations.css`.
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## Formas SVG
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Os arquivos de `assets/images/shapes/` são usados como **máscara CSS**
+(`mask: url(...)`): o SVG define só o formato e a cor vem do CSS
+(`background: var(--...)`). Por isso a cor do arquivo não importa.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+- Para trocar uma forma, substitua o arquivo mantendo o nome.
+- Formas que esticam (logo, pincelada, bordas, cartões) precisam de
+  `preserveAspectRatio="none"` na tag `<svg>`.
+- Tudo o que sair do `viewBox` é cortado: deixe uma folga se a forma tiver
+  contorno grosso.
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+## Formatação
 
-## Learn More
+O projeto tem `.editorconfig` e `.prettierrc.json` (2 espaços, aspas simples,
+linhas de até 100 caracteres). Com a extensão Prettier no editor, basta salvar o
+arquivo. Comentários de código ficam em inglês.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Observação sobre o CSS
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+A ordem dos `@import` em `css/main.css` reproduz a cascata original. Se criar
+um arquivo novo, adicione-o na posição correspondente à sua seção.
