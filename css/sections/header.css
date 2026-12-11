@@ -67,6 +67,8 @@
   display: inline-block;
   max-width: 0;
   overflow: hidden;
+  overflow-x: clip;
+  overflow-y: visible;
   opacity: 0;
   transition:
     max-width 1.1s cubic-bezier(0.3, 0.7, 0.2, 1),

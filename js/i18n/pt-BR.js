@@ -57,6 +57,7 @@ export default {
   'projects.filter.all': 'Todos',
   'projects.filter.personal': 'Pessoais',
   'projects.filter.course': 'Cursos e acadêmicos',
+  'projects.details': 'Mais detalhes',
   'projects.code': 'Código',
   'projects.live': 'Ver no ar',
 
@@ -76,6 +77,8 @@ export default {
   'contact.text':
     'Sempre aberto a oportunidades, posso te responder por e-mail, LinkedIn ou WhatsApp.',
   'contact.location': 'Local',
+  'contact.whatsappUrl':
+    'https://wa.me/5519990333976?text=Ol%C3%A1%2C%20Jo%C3%A3o%21%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar.',
   'footer.before': 'Feito com',
   'footer.heart': 'amor',
   'footer.after': '(e café) por... mim!',

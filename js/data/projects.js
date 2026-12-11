@@ -3,9 +3,33 @@
  *
  *  - category: 'personal' or 'course' (used by the filter)
  *  - tag:      short badge on the card (optional)
+ *  - details:  URL of the project's own page (optional; shown as the main link)
  *  - live:     URL of the live site (optional)
  */
 export const projects = [
+  {
+    category: 'personal',
+    name: '.ei',
+    desc: {
+      pt: 'Acompanha os pontos de programas de fidelidade e avisa quando eles atrasam.',
+      en: 'Tracks loyalty-program points and warns you when they are late.',
+    },
+    items: {
+      pt: [
+        'API em ASP.NET Core e app Android em .NET MAUI',
+        'JWT com refresh token, login com Google e push via Firebase',
+        'Docker Compose, Caddy, Serilog/Seq e deploy com GitHub Actions',
+      ],
+      en: [
+        'ASP.NET Core API and Android app in .NET MAUI',
+        'JWT with refresh tokens, Google sign-in and Firebase push',
+        'Docker Compose, Caddy, Serilog/Seq and GitHub Actions deployment',
+      ],
+    },
+    stack: ['ASP.NET Core', '.NET MAUI', 'PostgreSQL', 'Firebase'],
+    code: 'https://github.com/JoaoLubaw/.ei',
+    details: '/projetos/pontuei/',
+  },
   {
     category: 'personal',
     name: 'PromoFilterBot',
@@ -27,28 +51,6 @@ export const projects = [
     },
     stack: ['.NET 10', 'EF Core', 'PostgreSQL', 'xUnit', 'Docker'],
     code: 'https://github.com/JoaoLubaw/promoFilterBot',
-  },
-  {
-    category: 'personal',
-    name: '.Ei',
-    desc: {
-      pt: 'Acompanha os pontos de programas de fidelidade e avisa quando eles atrasam.',
-      en: 'Tracks loyalty-program points and warns you when they are late.',
-    },
-    items: {
-      pt: [
-        'API em ASP.NET Core e app Android em .NET MAUI',
-        'JWT com refresh token, login com Google e push via Firebase',
-        'Docker Compose, Caddy, Serilog/Seq e deploy com GitHub Actions',
-      ],
-      en: [
-        'ASP.NET Core API and Android app in .NET MAUI',
-        'JWT with refresh tokens, Google sign-in and Firebase push',
-        'Docker Compose, Caddy, Serilog/Seq and GitHub Actions deployment',
-      ],
-    },
-    stack: ['ASP.NET Core', '.NET MAUI', 'PostgreSQL', 'Firebase'],
-    code: 'https://github.com/JoaoLubaw/.ei',
   },
   {
     category: 'personal',

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Termos de Uso · .ei (Pontuei)</title>
+    <meta name="description" content="Regras de uso do aplicativo .ei (Pontuei)." />
+    <link rel="canonical" href="https://joaolubawaski.com.br/projetos/pontuei/termos/" />
+    <meta name="theme-color" content="#ede8e8" />
+    <link rel="icon" type="image/png" href="/projetos/pontuei/assets/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Caveat:wght@700&family=Sedgwick+Ave&family=Mulish:wght@400;600;700&display=swap" />
+    <link rel="stylesheet" href="/css/sections/header.css" />
+    <link rel="stylesheet" href="/projetos/pontuei/pontuei.css" />
+
+    <!-- Same language as the portfolio, set before the first paint (pontuei.js takes over) -->
+    <script>
+      (function () {
+        var lang;
+        try {
+          lang = localStorage.getItem('jl-lang');
+        } catch (e) {}
+        if (lang !== 'pt' && lang !== 'en') {
+          lang = (navigator.language || '').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en';
+        }
+        document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+      })();
+    </script>
+    <script type="module" src="/projetos/pontuei/pontuei.js"></script>
+  </head>
+  <body>
+    <!-- ================================================================
+       Portfolio header (same markup and CSS as the home page)
+       ================================================================ -->
+    <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="/" aria-label="João Lubawaski, início" data-i18n-label="a11y.home">
+          <!-- prettier-ignore -->
+          <span class="sig" aria-hidden="true">j<span class="x">oão </span>l<span class="x">ubawaski</span><span class="dot">.</span></span>
+        </a>
+
+        <nav class="links" aria-label="Seções" data-i18n-label="a11y.sections">
+          <a href="/#sobre" data-i18n="nav.about">Sobre</a>
+          <a href="/#experiencia" data-i18n="nav.experience">Experiência</a>
+          <a class="active" href="/#projetos" data-i18n="nav.projects">Projetos</a>
+          <a href="/#escritos" data-i18n="nav.writing">Escritos</a>
+          <a href="/#contato" data-i18n="nav.contact">Contato</a>
+        </nav>
+
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================================================================
+       .ei pages
+       ================================================================ -->
+    <div class="top">
+      <div class="wrap">
+        <a href="/projetos/pontuei/"><img src="/projetos/pontuei/assets/logo.png" alt=".ei" width="96" height="73" /></a>
+        <nav aria-label=".ei">
+          <a href="/projetos/pontuei/"><span data-only="pt">Início</span><span data-only="en">Home</span></a>
+          <a href="/projetos/pontuei/como-foi-feito/"><span data-only="pt">Como foi feito</span><span data-only="en">How it was built</span></a>
+          <a href="/projetos/pontuei/privacidade/"><span data-only="pt">Privacidade</span><span data-only="en">Privacy</span></a>
+          <a href="/projetos/pontuei/termos/" aria-current="page"><span data-only="pt">Termos de uso</span><span data-only="en">Terms of use</span></a>
+          <a href="/projetos/pontuei/excluir-conta/"><span data-only="pt">Excluir conta</span><span data-only="en">Delete account</span></a>
+        </nav>
+      </div>
+    </div>
+
+    <main class="wrap">
+      <article class="card" lang="pt-BR">
+        <p class="note" data-only="en" lang="en">
+          This page is available in Portuguese only: .ei is a Brazilian app and this is its legal text under
+          Brazil's data protection law (LGPD).
+        </p>
+        <h1>Termos de Uso</h1>
+        <p class="meta">Versão 1.0.0 · Última atualização: 10 de dezembro de 2026</p>
+
+        <p>
+          Estes termos regem o uso do aplicativo <strong>.ei (Pontuei)</strong>, desenvolvido e mantido por
+          <strong>João Lubawaski</strong>. Ao criar uma conta, você declara que leu e concorda com estes
+          termos e com a <a href="/projetos/pontuei/privacidade/">Política de Privacidade</a>.
+        </p>
+
+        <h2>1. O que é o .ei</h2>
+        <p>
+          O .ei é um organizador pessoal: você registra compras que geram pontos em programas de fidelidade, e
+          o aplicativo calcula até quando esses pontos deveriam ser creditados e avisa quando um prazo vence.
+          O serviço é gratuito.
+        </p>
+        <div class="note">
+          O .ei <strong>não é afiliado</strong> a nenhum programa de fidelidade (como Livelo, Esfera, Smiles,
+          LATAM Pass, Azul Fidelidade ou Dotz), loja ou banco. Ele não acessa suas contas nesses programas, não
+          credita pontos e não fala com eles em seu nome. Nomes e logotipos dos programas pertencem aos seus
+          titulares e aparecem apenas para identificá-los.
+        </div>
+
+        <h2>2. Sua conta</h2>
+        <ul>
+          <li>Você precisa ter pelo menos 18 anos para usar o .ei.</li>
+          <li>As informações do cadastro devem ser verdadeiras, e o e-mail precisa ser seu.</li>
+          <li>Você é responsável por manter a sua senha em segredo e pelas atividades feitas na sua conta. Se suspeitar de uso indevido, troque a senha e nos avise.</li>
+          <li>Você pode excluir a sua conta a qualquer momento, pelo app (Configurações → Deletar conta). Veja <a href="/projetos/pontuei/excluir-conta/">como funciona</a>.</li>
+        </ul>
+
+        <h2>3. Os dados que você cadastra</h2>
+        <ul>
+          <li>As compras, os valores, as datas e os comprovantes são informados por você, e você é responsável pela exatidão deles.</li>
+          <li>Envie apenas comprovantes que você tem o direito de usar. Evite anexar documentos com dados de outras pessoas.</li>
+          <li>Você continua dono do que envia. Você nos autoriza a guardar e processar esse conteúdo apenas para prestar o serviço, como descrito na Política de Privacidade.</li>
+        </ul>
+
+        <h2>4. Uso permitido</h2>
+        <p>Não é permitido:</p>
+        <ul>
+          <li>usar o .ei para fins ilegais ou para enviar conteúdo ilícito, ofensivo ou malicioso (como vírus);</li>
+          <li>tentar acessar contas ou dados de outras pessoas, ou partes do sistema que não sejam suas;</li>
+          <li>sobrecarregar, testar falhas ou interferir no funcionamento do serviço sem autorização;</li>
+          <li>usar meios automatizados para criar contas ou acessar o serviço em massa.</li>
+        </ul>
+        <p>Contas que violem estas regras podem ser suspensas ou excluídas.</p>
+
+        <h2>5. Estimativas e prazos</h2>
+        <p>
+          Os pontos estimados e os prazos são calculados com base nos dados que você informa (valor, pontos
+          por real, data de compra ou de recebimento e prazo). Eles servem como lembrete e
+          <strong>podem não corresponder</strong> às regras, às promoções ou aos créditos efetivos de cada
+          programa. Confira sempre as regras e o extrato do programa de fidelidade.
+        </p>
+
+        <h2>6. Disponibilidade e limitação de responsabilidade</h2>
+        <ul>
+          <li>O .ei é oferecido "no estado em que se encontra". Buscamos mantê-lo funcionando, mas ele pode ficar indisponível, ter falhas ou mudar sem aviso prévio.</li>
+          <li>Avisos por push ou e-mail dependem de serviços de terceiros e podem atrasar ou não chegar.</li>
+          <li>Na máxima extensão permitida pela lei, o .ei não se responsabiliza por pontos não creditados, vencidos ou perdidos, nem por decisões tomadas com base nas estimativas do aplicativo. Isso não afasta direitos que a lei garante a você como consumidor.</li>
+        </ul>
+
+        <h2>7. Encerramento</h2>
+        <p>
+          Você pode parar de usar o .ei e excluir sua conta quando quiser. Podemos encerrar o serviço ou uma
+          conta que viole estes termos; se o serviço for encerrado, avisaremos com antecedência razoável sempre
+          que possível.
+        </p>
+
+        <h2>8. Mudanças nos termos</h2>
+        <p>
+          Estes termos podem ser atualizados. A versão e a data ficam no topo desta página. Quando a mudança
+          for relevante, avisaremos pelo aplicativo ou por e-mail antes de ela valer. Continuar usando o .ei
+          depois disso significa concordar com a nova versão.
+        </p>
+
+        <h2>9. Lei aplicável e contato</h2>
+        <p>
+          Estes termos seguem as leis brasileiras. Fica eleito o foro do domicílio do usuário. Dúvidas:
+          <a href="mailto:pontuei@joaolubawaski.com.br">pontuei@joaolubawaski.com.br</a>.
+        </p>
+      </article>
+    </main>
+
+    <!-- ================================================================
+       Footer (same as the portfolio)
+       ================================================================ -->
+    <footer>
+      <div class="wrap">
+        <a class="more" href="/#projetos">
+          <span aria-hidden="true">&larr;</span>
+          <span data-only="pt">Ver outros projetos</span><span data-only="en">See other projects</span>
+        </a>
+        <p>
+          <span data-i18n="footer.before">Feito com</span>
+          <span class="heart" role="img" aria-label="amor" data-i18n-label="footer.heart"></span>
+          <span data-i18n="footer.after">(e café) por... mim!</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

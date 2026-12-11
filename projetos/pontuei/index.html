@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-en=".ei (Pontuei) · Never been easier to dot the i's">.ei (Pontuei) · Nunca foi tão fácil colocar os pontos nos I's</title>
+    <meta
+      name="description"
+      data-en=".ei tracks the purchases that earn loyalty-program points and warns you when the points don't land on time."
+      content="O .ei acompanha as compras que geram pontos em programas de fidelidade e avisa quando os pontos não caem no prazo." />
+    <link rel="canonical" href="https://joaolubawaski.com.br/projetos/pontuei/" />
+    <meta name="theme-color" content="#ede8e8" />
+    <link rel="icon" type="image/png" href="/projetos/pontuei/assets/icon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://joaolubawaski.com.br/projetos/pontuei/" />
+    <meta property="og:site_name" content=".ei (Pontuei)" />
+    <meta property="og:title" content=".ei · Nunca foi tão fácil colocar os pontos nos I's" />
+    <meta property="og:description" content="Acompanhe as compras que geram pontos e saiba quando eles atrasam." />
+    <meta property="og:image" content="https://joaolubawaski.com.br/projetos/pontuei/assets/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Caveat:wght@700&family=Sedgwick+Ave&family=Mulish:wght@400;600;700&display=swap" />
+    <link rel="stylesheet" href="/css/sections/header.css" />
+    <link rel="stylesheet" href="/projetos/pontuei/pontuei.css" />
+
+    <!-- Same language as the portfolio, set before the first paint (pontuei.js takes over) -->
+    <script>
+      (function () {
+        var lang;
+        try {
+          lang = localStorage.getItem('jl-lang');
+        } catch (e) {}
+        if (lang !== 'pt' && lang !== 'en') {
+          lang = (navigator.language || '').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en';
+        }
+        document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+      })();
+    </script>
+    <script type="module" src="/projetos/pontuei/pontuei.js"></script>
+  </head>
+  <body>
+    <!-- ================================================================
+       Portfolio header (same markup and CSS as the home page)
+       ================================================================ -->
+    <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="/" aria-label="João Lubawaski, início" data-i18n-label="a11y.home">
+          <!-- prettier-ignore -->
+          <span class="sig" aria-hidden="true">j<span class="x">oão </span>l<span class="x">ubawaski</span><span class="dot">.</span></span>
+        </a>
+
+        <nav class="links" aria-label="Seções" data-i18n-label="a11y.sections">
+          <a href="/#sobre" data-i18n="nav.about">Sobre</a>
+          <a href="/#experiencia" data-i18n="nav.experience">Experiência</a>
+          <a class="active" href="/#projetos" data-i18n="nav.projects">Projetos</a>
+          <a href="/#escritos" data-i18n="nav.writing">Escritos</a>
+          <a href="/#contato" data-i18n="nav.contact">Contato</a>
+        </nav>
+
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================================================================
+       .ei pages
+       ================================================================ -->
+    <div class="top">
+      <div class="wrap">
+        <a href="/projetos/pontuei/"><img src="/projetos/pontuei/assets/logo.png" alt=".ei" width="96" height="73" /></a>
+        <nav aria-label=".ei">
+          <a href="/projetos/pontuei/" aria-current="page"><span data-only="pt">Início</span><span data-only="en">Home</span></a>
+          <a href="/projetos/pontuei/como-foi-feito/"><span data-only="pt">Como foi feito</span><span data-only="en">How it was built</span></a>
+          <a href="/projetos/pontuei/privacidade/"><span data-only="pt">Privacidade</span><span data-only="en">Privacy</span></a>
+          <a href="/projetos/pontuei/termos/"><span data-only="pt">Termos de uso</span><span data-only="en">Terms of use</span></a>
+          <a href="/projetos/pontuei/excluir-conta/"><span data-only="pt">Excluir conta</span><span data-only="en">Delete account</span></a>
+        </nav>
+      </div>
+    </div>
+
+    <main class="wrap">
+      <!-- Portuguese -->
+      <article class="card" data-only="pt">
+        <div class="hero">
+          <img src="/projetos/pontuei/assets/logo.png" alt=".ei" width="180" height="137" />
+          <h1 class="headline">
+            Nunca foi tão fácil colocar
+            <span class="mark">os pontos nos I's</span>
+          </h1>
+          <p>
+            Registre as compras que geram pontos em programas de fidelidade e o .ei avisa quando os pontos
+            não caem no prazo, para você cobrar o que é seu.
+          </p>
+          <div class="get">
+            <a class="btn solid" href="https://github.com/JoaoLubaw/.ei/releases/latest/download/pontuei.apk" download>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M11 3h2v9.2l3.3-3.3 1.4 1.4L12 16l-5.7-5.7 1.4-1.4 3.3 3.3V3zM5 18h14v2H5z" /></svg>
+              Baixar para Android (APK)
+            </a>
+            <span class="badge">Em breve na Google Play</span>
+          </div>
+          <p class="get-note">
+            Versão antecipada, direto do <a href="https://github.com/JoaoLubaw/.ei/releases/latest" target="_blank" rel="noopener noreferrer">GitHub</a>.
+            Requer Android 7 ou superior. Ao abrir o arquivo, o Android pede permissão para instalar apps dessa fonte.
+          </p>
+        </div>
+
+        <div class="features">
+          <section class="feature">
+            <h3>Prazos sob controle</h3>
+            <p>Cada compra tem o seu prazo de crédito calculado, a partir da data da compra ou do recebimento.</p>
+          </section>
+          <section class="feature">
+            <h3>Avisos na hora certa</h3>
+            <p>Notificação e e-mail quando um prazo vence e os pontos ainda não entraram.</p>
+          </section>
+          <section class="feature">
+            <h3>Comprovantes juntos</h3>
+            <p>Guarde fotos e PDFs das notas junto de cada compra, prontos para uma contestação.</p>
+          </section>
+          <section class="feature">
+            <h3>Todos os programas</h3>
+            <p>Livelo, Esfera, Smiles, LATAM Pass, Azul e outros, organizados em cartões como numa carteira.</p>
+          </section>
+        </div>
+
+        <section class="showcase" aria-labelledby="showcase-title">
+          <p class="kicker">antes de tudo...</p>
+          <h2 id="showcase-title">Um projeto de portfólio</h2>
+          <p>
+            O .ei existe para mostrar como eu construo um sistema de ponta a ponta: API, app Android, banco de
+            dados, infraestrutura e deploy. Ele funciona de verdade, mas é <strong>pequeno de propósito</strong>:
+            roda numa máquina gratuita, não tem anúncios, não cobra nada e tem <strong>retorno financeiro
+            zero</strong>. O código é aberto.
+          </p>
+          <ul class="tags">
+            <li>Código aberto</li>
+            <li>Máquina gratuita</li>
+            <li>Sem fins lucrativos</li>
+            <li>.NET 10</li>
+          </ul>
+          <div class="actions">
+            <a class="btn solid" href="/projetos/pontuei/como-foi-feito/">Como foi feito</a>
+            <a class="btn" href="https://github.com/JoaoLubaw/.ei" target="_blank" rel="noopener noreferrer">Código no GitHub</a>
+          </div>
+        </section>
+
+        <h2>Seus dados</h2>
+        <p>
+          O .ei não tem anúncios, não vende dados e não acessa suas contas nos programas de fidelidade. Leia a
+          <a href="/projetos/pontuei/privacidade/">Política de Privacidade</a> e os
+          <a href="/projetos/pontuei/termos/">Termos de Uso</a>. Quer sair? Veja
+          <a href="/projetos/pontuei/excluir-conta/">como excluir sua conta</a>.
+        </p>
+
+        <h2>Contato</h2>
+        <p>
+          Dúvidas, sugestões ou pedidos sobre seus dados:
+          <a href="mailto:pontuei@joaolubawaski.com.br">pontuei@joaolubawaski.com.br</a>.
+        </p>
+
+        <p class="meta">
+          O .ei não é afiliado a nenhum programa de fidelidade. Nomes e logotipos dos programas pertencem aos
+          seus titulares.
+        </p>
+      </article>
+
+      <!-- English -->
+      <article class="card" data-only="en" lang="en">
+        <div class="hero">
+          <img src="/projetos/pontuei/assets/logo.png" alt=".ei" width="180" height="137" />
+          <h1 class="headline">
+            Never been easier to
+            <span class="mark">dot the i's</span>
+          </h1>
+          <p>
+            Log the purchases that earn loyalty-program points and .ei warns you when the points don't land
+            on time, so you can claim what's yours.
+          </p>
+          <div class="get">
+            <a class="btn solid" href="https://github.com/JoaoLubaw/.ei/releases/latest/download/pontuei.apk" download>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M11 3h2v9.2l3.3-3.3 1.4 1.4L12 16l-5.7-5.7 1.4-1.4 3.3 3.3V3zM5 18h14v2H5z" /></svg>
+              Download for Android (APK)
+            </a>
+            <span class="badge">Coming soon to Google Play</span>
+          </div>
+          <p class="get-note">
+            Early version, straight from <a href="https://github.com/JoaoLubaw/.ei/releases/latest" target="_blank" rel="noopener noreferrer">GitHub</a>.
+            Requires Android 7 or later. When you open the file, Android asks permission to install apps from that source.
+          </p>
+        </div>
+
+        <div class="features">
+          <section class="feature">
+            <h3>Deadlines under control</h3>
+            <p>Every purchase gets its own crediting deadline, counted from the purchase or delivery date.</p>
+          </section>
+          <section class="feature">
+            <h3>Alerts at the right time</h3>
+            <p>A push notification and an e-mail when a deadline passes and the points still haven't arrived.</p>
+          </section>
+          <section class="feature">
+            <h3>Receipts in one place</h3>
+            <p>Keep photos and PDFs of receipts with each purchase, ready for a dispute.</p>
+          </section>
+          <section class="feature">
+            <h3>Every program</h3>
+            <p>Livelo, Esfera, Smiles, LATAM Pass, Azul and more, organized as cards, like in a wallet.</p>
+          </section>
+        </div>
+
+        <section class="showcase" aria-labelledby="showcase-title-en">
+          <p class="kicker">first things first...</p>
+          <h2 id="showcase-title-en">A portfolio project</h2>
+          <p>
+            .ei exists to show how I build a system end to end: API, Android app, database, infrastructure
+            and deployment. It really works, but it is <strong>small on purpose</strong>: it runs on a free
+            server, has no ads, charges nothing and makes <strong>zero revenue</strong>. The code is open source.
+          </p>
+          <ul class="tags">
+            <li>Open source</li>
+            <li>Free server</li>
+            <li>Non-profit</li>
+            <li>.NET 10</li>
+          </ul>
+          <div class="actions">
+            <a class="btn solid" href="/projetos/pontuei/como-foi-feito/">How it was built</a>
+            <a class="btn" href="https://github.com/JoaoLubaw/.ei" target="_blank" rel="noopener noreferrer">Code on GitHub</a>
+          </div>
+        </section>
+
+        <h2>Your data</h2>
+        <p>
+          .ei has no ads, doesn't sell data and doesn't access your loyalty-program accounts. Read the
+          <a href="/projetos/pontuei/privacidade/">Privacy Policy</a> and the
+          <a href="/projetos/pontuei/termos/">Terms of Use</a> (in Portuguese). Want out? See
+          <a href="/projetos/pontuei/excluir-conta/">how to delete your account</a>.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          Questions, suggestions or requests about your data:
+          <a href="mailto:pontuei@joaolubawaski.com.br">pontuei@joaolubawaski.com.br</a>.
+        </p>
+
+        <p class="meta">
+          The app is in Portuguese and built for Brazilian loyalty programs. .ei is not affiliated with any of
+          them; program names and logos belong to their owners.
+        </p>
+      </article>
+    </main>
+
+    <!-- ================================================================
+       Footer (same as the portfolio)
+       ================================================================ -->
+    <footer>
+      <div class="wrap">
+        <a class="more" href="/#projetos">
+          <span aria-hidden="true">&larr;</span>
+          <span data-only="pt">Ver outros projetos</span><span data-only="en">See other projects</span>
+        </a>
+        <p>
+          <span data-i18n="footer.before">Feito com</span>
+          <span class="heart" role="img" aria-label="amor" data-i18n-label="footer.heart"></span>
+          <span data-i18n="footer.after">(e café) por... mim!</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

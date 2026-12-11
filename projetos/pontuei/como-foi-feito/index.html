@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-en="How it was built · .ei (Pontuei)">Como foi feito · .ei (Pontuei)</title>
+    <meta
+      name="description"
+      data-en="Behind the scenes of .ei (Pontuei): an open-source .NET portfolio project running on a free server."
+      content="Os bastidores técnicos do .ei (Pontuei): um projeto de portfólio em .NET, de código aberto, que roda numa máquina gratuita." />
+    <link rel="canonical" href="https://joaolubawaski.com.br/projetos/pontuei/como-foi-feito/" />
+    <meta name="theme-color" content="#ede8e8" />
+    <link rel="icon" type="image/png" href="/projetos/pontuei/assets/icon.png" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://joaolubawaski.com.br/projetos/pontuei/como-foi-feito/" />
+    <meta property="og:site_name" content=".ei (Pontuei)" />
+    <meta property="og:title" content="Como o .ei foi feito" />
+    <meta property="og:description" content="Um projeto de portfólio em .NET, de código aberto, que roda numa máquina gratuita." />
+    <meta property="og:image" content="https://joaolubawaski.com.br/projetos/pontuei/assets/og-image.jpg" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Caveat:wght@700&family=Sedgwick+Ave&family=Mulish:wght@400;600;700&display=swap" />
+    <link rel="stylesheet" href="/css/sections/header.css" />
+    <link rel="stylesheet" href="/projetos/pontuei/pontuei.css" />
+
+    <!-- Same language as the portfolio, set before the first paint (pontuei.js takes over) -->
+    <script>
+      (function () {
+        var lang;
+        try {
+          lang = localStorage.getItem('jl-lang');
+        } catch (e) {}
+        if (lang !== 'pt' && lang !== 'en') {
+          lang = (navigator.language || '').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en';
+        }
+        document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+      })();
+    </script>
+    <script type="module" src="/projetos/pontuei/pontuei.js"></script>
+  </head>
+  <body>
+    <!-- ================================================================
+       Portfolio header (same markup and CSS as the home page)
+       ================================================================ -->
+    <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="/" aria-label="João Lubawaski, início" data-i18n-label="a11y.home">
+          <!-- prettier-ignore -->
+          <span class="sig" aria-hidden="true">j<span class="x">oão </span>l<span class="x">ubawaski</span><span class="dot">.</span></span>
+        </a>
+
+        <nav class="links" aria-label="Seções" data-i18n-label="a11y.sections">
+          <a href="/#sobre" data-i18n="nav.about">Sobre</a>
+          <a href="/#experiencia" data-i18n="nav.experience">Experiência</a>
+          <a class="active" href="/#projetos" data-i18n="nav.projects">Projetos</a>
+          <a href="/#escritos" data-i18n="nav.writing">Escritos</a>
+          <a href="/#contato" data-i18n="nav.contact">Contato</a>
+        </nav>
+
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================================================================
+       .ei pages
+       ================================================================ -->
+    <div class="top">
+      <div class="wrap">
+        <a href="/projetos/pontuei/"><img src="/projetos/pontuei/assets/logo.png" alt=".ei" width="96" height="73" /></a>
+        <nav aria-label=".ei">
+          <a href="/projetos/pontuei/"><span data-only="pt">Início</span><span data-only="en">Home</span></a>
+          <a href="/projetos/pontuei/como-foi-feito/" aria-current="page"><span data-only="pt">Como foi feito</span><span data-only="en">How it was built</span></a>
+          <a href="/projetos/pontuei/privacidade/"><span data-only="pt">Privacidade</span><span data-only="en">Privacy</span></a>
+          <a href="/projetos/pontuei/termos/"><span data-only="pt">Termos de uso</span><span data-only="en">Terms of use</span></a>
+          <a href="/projetos/pontuei/excluir-conta/"><span data-only="pt">Excluir conta</span><span data-only="en">Delete account</span></a>
+        </nav>
+      </div>
+    </div>
+
+    <main class="wrap">
+      <!-- Portuguese -->
+      <article class="card" data-only="pt">
+        <h1>Como o .ei foi feito</h1>
+        <p class="meta">Os bastidores técnicos · em desenvolvimento desde junho de 2026</p>
+
+        <!-- ============================================================
+           Portfolio notice
+           ============================================================ -->
+        <p class="lead">
+          O .ei é um <strong>projeto de portfólio</strong>. Ele resolve um problema real (pontos que não caem
+          no prazo), mas o objetivo principal é mostrar como eu construo um sistema completo, da API ao app
+          na loja, passando por banco de dados, infraestrutura, deploy e LGPD.
+        </p>
+
+        <div class="stats">
+          <div class="stat"><b>R$ 0</b><span>de retorno financeiro: sem anúncios, sem planos pagos</span></div>
+          <div class="stat"><b>1</b><span>máquina gratuita na Oracle Cloud rodando tudo</span></div>
+          <div class="stat"><b>100%</b><span>do código aberto no GitHub</span></div>
+          <div class="stat"><b>3</b><span>projetos .NET: API, app e contratos compartilhados</span></div>
+        </div>
+
+        <div class="note">
+          <strong>Pequeno de propósito.</strong> O .ei não foi pensado para milhões de usuários, e nem precisa:
+          é um serviço de porte bem reduzido, mantido por uma pessoa, sem custo para quem usa e sem retorno
+          para quem mantém. Mesmo assim, foi feito com o cuidado de um produto de verdade.
+        </div>
+
+        <div class="actions">
+          <a class="btn solid" href="https://github.com/JoaoLubaw/.ei" target="_blank" rel="noopener noreferrer">Ver o código no GitHub</a>
+          <a class="btn" href="/#projetos">Outros projetos</a>
+        </div>
+
+        <!-- ============================================================
+           Architecture
+           ============================================================ -->
+        <h2>Arquitetura</h2>
+        <p>
+          Tudo o que é do .ei roda numa única máquina, com Docker Compose. Só o Caddy fala com a internet:
+          a API, o banco, o cache, os arquivos e os logs ficam numa rede interna, sem portas expostas.
+        </p>
+
+        <figure class="arch">
+          <div class="arch-client">App Android<small>.NET MAUI</small></div>
+          <span class="arch-link">HTTPS</span>
+
+          <div class="machine">
+            <span class="machine-label">1 máquina gratuita · Oracle Cloud</span>
+            <div class="arch-row">
+              <div class="node node--main">Caddy &rarr; API<small>proxy reverso com HTTPS &middot; ASP.NET Core, .NET 10</small></div>
+            </div>
+            <div class="arch-row">
+              <div class="node">PostgreSQL 17<small>dados</small></div>
+              <div class="node">SeaweedFS<small>comprovantes (S3)</small></div>
+              <div class="node">Redis<small>cache</small></div>
+              <div class="node">Seq<small>logs estruturados</small></div>
+            </div>
+          </div>
+
+          <div class="arch-row arch-outside">
+            <div class="node">Firebase<small>login com Google e push</small></div>
+            <div class="node">Resend<small>e-mails</small></div>
+            <div class="node">GitHub Actions<small>build e deploy</small></div>
+          </div>
+        </figure>
+
+        <!-- ============================================================
+           Stack
+           ============================================================ -->
+        <h2>Tecnologias</h2>
+        <dl class="stack">
+          <div>
+            <dt>API</dt>
+            <dd>C# e ASP.NET Core (.NET 10), Entity Framework Core com Npgsql, Mapster, Swagger</dd>
+          </div>
+          <div>
+            <dt>App</dt>
+            <dd>.NET MAUI, só Android, com contratos (DTOs e enums) compartilhados com a API</dd>
+          </div>
+          <div>
+            <dt>Banco de dados</dt>
+            <dd>PostgreSQL 17, com o schema em SQL puro e migrações versionadas</dd>
+          </div>
+          <div>
+            <dt>Arquivos</dt>
+            <dd>SeaweedFS (compatível com S3) e SkiaSharp para tratar as imagens</dd>
+          </div>
+          <div>
+            <dt>Autenticação</dt>
+            <dd>JWT com refresh token rotativo, BCrypt e login com Google via Firebase</dd>
+          </div>
+          <div>
+            <dt>Avisos</dt>
+            <dd>Push pelo Firebase Cloud Messaging e e-mails pela Resend</dd>
+          </div>
+          <div>
+            <dt>Observabilidade</dt>
+            <dd>Serilog com Seq e health check em <code>/health</code></dd>
+          </div>
+          <div>
+            <dt>Infraestrutura</dt>
+            <dd>Docker Compose, Caddy, GitHub Actions, GHCR e Firebase App Distribution</dd>
+          </div>
+        </dl>
+
+        <!-- ============================================================
+           Highlights
+           ============================================================ -->
+        <h2>Decisões que eu gosto</h2>
+        <div class="features features--wide">
+          <section class="feature">
+            <h3>Camadas claras</h3>
+            <p>
+              Controller, Service e Repository, com um Unit of Work que salva tudo de uma vez no fim de cada
+              caso de uso. Falhas esperadas voltam como resultado com código de erro, não como exceção.
+            </p>
+          </section>
+          <section class="feature">
+            <h3>Sessões seguras</h3>
+            <p>
+              Refresh tokens rotativos, guardados só como hash e revogáveis por aparelho. No app, várias
+              requisições que expiram juntas disparam uma única renovação.
+            </p>
+          </section>
+          <section class="feature">
+            <h3>Comprovantes tratados</h3>
+            <p>
+              O tipo do arquivo é detectado pelo conteúdo. Fotos viram WebP, são reduzidas e perdem os
+              metadados (como o GPS). Os arquivos só abrem por links temporários.
+            </p>
+          </section>
+          <section class="feature">
+            <h3>Banco em SQL puro</h3>
+            <p>
+              Nada de migrations do EF: o schema é versionado em scripts SQL, e as migrações pendentes rodam
+              sozinhas antes de a API subir. Se uma falhar, o deploy para.
+            </p>
+          </section>
+          <section class="feature">
+            <h3>Um job por dia</h3>
+            <p>
+              No horário de Brasília, marca as compras atrasadas, grava a notificação e só então envia e-mail e
+              push, limpando os tokens de aparelhos que não existem mais.
+            </p>
+          </section>
+          <section class="feature">
+            <h3>Deploy por tag</h3>
+            <p>
+              Uma tag de versão gera a imagem da API, aplica as migrações no servidor, atualiza os containers e
+              publica o app Android assinado (.aab e .apk).
+            </p>
+          </section>
+        </div>
+
+        <!-- ============================================================
+           Privacy by design
+           ============================================================ -->
+        <h2>Privacidade desde o código</h2>
+        <p>
+          As promessas da <a href="/projetos/pontuei/privacidade/">Política de Privacidade</a> são o que o
+          código faz: senhas e tokens só como hash, nenhum serviço interno exposto, nenhuma ferramenta de
+          rastreamento e, ao <a href="/projetos/pontuei/excluir-conta/">excluir a conta</a>, as compras, os
+          comprovantes e as notificações são apagados de verdade, na mesma operação.
+        </p>
+
+        <p class="meta">
+          Quer conversar sobre o projeto ou sobre alguma dessas escolhas? Escreva para
+          <a href="mailto:oi@joaolubawaski.com.br">oi@joaolubawaski.com.br</a>.
+        </p>
+      </article>
+
+      <!-- English -->
+      <article class="card" data-only="en" lang="en">
+        <h1>How .ei was built</h1>
+        <p class="meta">Behind the scenes · in development since June 2026</p>
+
+        <p class="lead">
+          .ei is a <strong>portfolio project</strong>. It solves a real problem (points that don't land on
+          time), but its main goal is to show how I build a complete system, from the API to the app in the
+          store, including the database, infrastructure, deployment and Brazil's data protection law (LGPD).
+        </p>
+
+        <div class="stats">
+          <div class="stat"><b>R$ 0</b><span>of revenue: no ads, no paid plans</span></div>
+          <div class="stat"><b>1</b><span>free Oracle Cloud server running everything</span></div>
+          <div class="stat"><b>100%</b><span>of the code open on GitHub</span></div>
+          <div class="stat"><b>3</b><span>.NET projects: API, app and shared contracts</span></div>
+        </div>
+
+        <div class="note">
+          <strong>Small on purpose.</strong> .ei wasn't designed for millions of users, and it doesn't need
+          to be: it's a very small service, run by one person, free for whoever uses it and with no return for
+          whoever runs it. Even so, it was built with the care of a real product.
+        </div>
+
+        <div class="actions">
+          <a class="btn solid" href="https://github.com/JoaoLubaw/.ei" target="_blank" rel="noopener noreferrer">See the code on GitHub</a>
+          <a class="btn" href="/#projetos">Other projects</a>
+        </div>
+
+        <h2>Architecture</h2>
+        <p>
+          Everything .ei needs runs on a single server, with Docker Compose. Only Caddy talks to the internet:
+          the API, database, cache, files and logs stay on an internal network, with no exposed ports.
+        </p>
+
+        <figure class="arch">
+          <div class="arch-client">Android app<small>.NET MAUI</small></div>
+          <span class="arch-link">HTTPS</span>
+
+          <div class="machine">
+            <span class="machine-label">1 free server · Oracle Cloud</span>
+            <div class="arch-row">
+              <div class="node node--main">Caddy &rarr; API<small>reverse proxy with HTTPS &middot; ASP.NET Core, .NET 10</small></div>
+            </div>
+            <div class="arch-row">
+              <div class="node">PostgreSQL 17<small>data</small></div>
+              <div class="node">SeaweedFS<small>receipts (S3)</small></div>
+              <div class="node">Redis<small>cache</small></div>
+              <div class="node">Seq<small>structured logs</small></div>
+            </div>
+          </div>
+
+          <div class="arch-row arch-outside">
+            <div class="node">Firebase<small>Google sign-in and push</small></div>
+            <div class="node">Resend<small>e-mails</small></div>
+            <div class="node">GitHub Actions<small>build and deploy</small></div>
+          </div>
+        </figure>
+
+        <h2>Tech stack</h2>
+        <dl class="stack">
+          <div>
+            <dt>API</dt>
+            <dd>C# and ASP.NET Core (.NET 10), Entity Framework Core with Npgsql, Mapster, Swagger</dd>
+          </div>
+          <div>
+            <dt>App</dt>
+            <dd>.NET MAUI, Android only, with contracts (DTOs and enums) shared with the API</dd>
+          </div>
+          <div>
+            <dt>Database</dt>
+            <dd>PostgreSQL 17, with the schema in plain SQL and versioned migrations</dd>
+          </div>
+          <div>
+            <dt>Files</dt>
+            <dd>SeaweedFS (S3-compatible) and SkiaSharp for image processing</dd>
+          </div>
+          <div>
+            <dt>Authentication</dt>
+            <dd>JWT with rotating refresh tokens, BCrypt and Google sign-in through Firebase</dd>
+          </div>
+          <div>
+            <dt>Alerts</dt>
+            <dd>Push through Firebase Cloud Messaging and e-mails through Resend</dd>
+          </div>
+          <div>
+            <dt>Observability</dt>
+            <dd>Serilog with Seq and a health check at <code>/health</code></dd>
+          </div>
+          <div>
+            <dt>Infrastructure</dt>
+            <dd>Docker Compose, Caddy, GitHub Actions, GHCR and Firebase App Distribution</dd>
+          </div>
+        </dl>
+
+        <h2>Decisions I like</h2>
+        <div class="features features--wide">
+          <section class="feature">
+            <h3>Clear layers</h3>
+            <p>
+              Controller, Service and Repository, with a Unit of Work that saves everything at once at the end
+              of each use case. Expected failures come back as results with an error code, not as exceptions.
+            </p>
+          </section>
+          <section class="feature">
+            <h3>Secure sessions</h3>
+            <p>
+              Rotating refresh tokens, stored only as hashes and revocable per device. In the app, several
+              requests that expire together trigger a single refresh.
+            </p>
+          </section>
+          <section class="feature">
+            <h3>Careful with receipts</h3>
+            <p>
+              The file type is detected from its content. Photos become WebP, get downscaled and lose their
+              metadata (such as GPS). Files only open through temporary links.
+            </p>
+          </section>
+          <section class="feature">
+            <h3>Plain SQL database</h3>
+            <p>
+              No EF migrations: the schema is versioned in SQL scripts, and pending migrations run on their own
+              before the API starts. If one fails, the deployment stops.
+            </p>
+          </section>
+          <section class="feature">
+            <h3>One job a day</h3>
+            <p>
+              On Brasília time, it flags late purchases, saves the notification and only then sends the e-mail
+              and push, cleaning up tokens from devices that no longer exist.
+            </p>
+          </section>
+          <section class="feature">
+            <h3>Deploy by tag</h3>
+            <p>
+              A version tag builds the API image, applies the migrations on the server, updates the containers
+              and publishes the signed Android app (.aab and .apk).
+            </p>
+          </section>
+        </div>
+
+        <h2>Privacy in the code</h2>
+        <p>
+          What the <a href="/projetos/pontuei/privacidade/">Privacy Policy</a> promises is what the code does:
+          passwords and tokens only as hashes, no internal service exposed, no tracking tools and, when you
+          <a href="/projetos/pontuei/excluir-conta/">delete your account</a>, purchases, receipts and
+          notifications are really erased, in the same operation.
+        </p>
+
+        <p class="meta">
+          Want to talk about the project or any of these choices? Write to
+          <a href="mailto:oi@joaolubawaski.com.br">oi@joaolubawaski.com.br</a>.
+        </p>
+      </article>
+    </main>
+
+    <!-- ================================================================
+       Footer (same as the portfolio)
+       ================================================================ -->
+    <footer>
+      <div class="wrap">
+        <a class="more" href="/#projetos">
+          <span aria-hidden="true">&larr;</span>
+          <span data-only="pt">Ver outros projetos</span><span data-only="en">See other projects</span>
+        </a>
+        <p>
+          <span data-i18n="footer.before">Feito com</span>
+          <span class="heart" role="img" aria-label="amor" data-i18n-label="footer.heart"></span>
+          <span data-i18n="footer.after">(e café) por... mim!</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

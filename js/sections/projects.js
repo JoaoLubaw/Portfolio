@@ -16,6 +16,7 @@ const projectTemplate = (lang, dict) => (project) => `
       <ul>${renderList(project.items[lang], (item) => `<li>${esc(item)}</li>`)}</ul>
       <div class="chips">${renderList(project.stack, (tech) => `<span class="chip">${esc(tech)}</span>`)}</div>
       <div class="links2">
+        ${project.details ? `<a class="details" href="${esc(project.details)}">${esc(dict['projects.details'])} →</a>` : ''}
         <a href="${esc(project.code)}">${esc(dict['projects.code'])} →</a>
         ${project.live ? `<a href="${esc(project.live)}">${esc(dict['projects.live'])} →</a>` : ''}
       </div>
