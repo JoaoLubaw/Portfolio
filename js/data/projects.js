@@ -9,7 +9,7 @@
 export const projects = [
   {
     category: 'personal',
-    name: '.Ei',
+    name: '.ei',
     desc: {
       pt: 'Acompanha os pontos de programas de fidelidade e avisa quando eles atrasam.',
       en: 'Tracks loyalty-program points and warns you when they are late.',
