@@ -381,6 +381,28 @@ th {
   font-size: 15px;
 }
 
+/* Download: APK button + "coming soon to Google Play" badge */
+.get {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px 16px;
+  margin-top: 26px;
+}
+
+.get .badge {
+  margin-top: 0;
+}
+
+.hero .get-note {
+  margin-top: 12px;
+  max-width: 30em;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
 .badge::before {
   content: '';
   width: 9px;

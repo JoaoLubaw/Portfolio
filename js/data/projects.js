@@ -9,29 +9,7 @@
 export const projects = [
   {
     category: 'personal',
-    name: 'PromoFilterBot',
-    desc: {
-      pt: 'Bot de Telegram: você cadastra o produto e o preço máximo, e recebe no privado as ofertas que combinam.',
-      en: 'Telegram bot: set a product and a max price, and get the matching deals in private.',
-    },
-    items: {
-      pt: [
-        'Worker Service em .NET 10 que lê canais de promoção e extrai preço, loja e cupom',
-        'Índice invertido em memória, fila interna e limite de envio do Telegram',
-        'Testes com xUnit e deploy em VM via GitHub Actions',
-      ],
-      en: [
-        '.NET 10 Worker Service that reads deal channels and extracts price, store and coupon',
-        'In-memory inverted index, internal queue and Telegram rate limiting',
-        'xUnit tests and VM deployment through GitHub Actions',
-      ],
-    },
-    stack: ['.NET 10', 'EF Core', 'PostgreSQL', 'xUnit', 'Docker'],
-    code: 'https://github.com/JoaoLubaw/promoFilterBot',
-  },
-  {
-    category: 'personal',
-    name: '.ei',
+    name: '.Ei',
     desc: {
       pt: 'Acompanha os pontos de programas de fidelidade e avisa quando eles atrasam.',
       en: 'Tracks loyalty-program points and warns you when they are late.',
@@ -51,6 +29,28 @@ export const projects = [
     stack: ['ASP.NET Core', '.NET MAUI', 'PostgreSQL', 'Firebase'],
     code: 'https://github.com/JoaoLubaw/.ei',
     details: '/projetos/pontuei/',
+  },
+  {
+    category: 'personal',
+    name: 'PromoFilterBot',
+    desc: {
+      pt: 'Bot de Telegram: você cadastra o produto e o preço máximo, e recebe no privado as ofertas que combinam.',
+      en: 'Telegram bot: set a product and a max price, and get the matching deals in private.',
+    },
+    items: {
+      pt: [
+        'Worker Service em .NET 10 que lê canais de promoção e extrai preço, loja e cupom',
+        'Índice invertido em memória, fila interna e limite de envio do Telegram',
+        'Testes com xUnit e deploy em VM via GitHub Actions',
+      ],
+      en: [
+        '.NET 10 Worker Service that reads deal channels and extracts price, store and coupon',
+        'In-memory inverted index, internal queue and Telegram rate limiting',
+        'xUnit tests and VM deployment through GitHub Actions',
+      ],
+    },
+    stack: ['.NET 10', 'EF Core', 'PostgreSQL', 'xUnit', 'Docker'],
+    code: 'https://github.com/JoaoLubaw/promoFilterBot',
   },
   {
     category: 'personal',
