@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Excluir conta · .ei (Pontuei)</title>
+    <meta name="description" content="Como excluir sua conta do .ei (Pontuei) e quais dados são apagados." />
+    <link rel="canonical" href="https://joaolubawaski.com.br/projetos/pontuei/excluir-conta/" />
+    <meta name="theme-color" content="#ede8e8" />
+    <link rel="icon" type="image/png" href="/projetos/pontuei/assets/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Caveat:wght@700&family=Sedgwick+Ave&family=Mulish:wght@400;600;700&display=swap" />
+    <link rel="stylesheet" href="/css/sections/header.css" />
+    <link rel="stylesheet" href="/projetos/pontuei/pontuei.css" />
+
+    <!-- Same language as the portfolio, set before the first paint (pontuei.js takes over) -->
+    <script>
+      (function () {
+        var lang;
+        try {
+          lang = localStorage.getItem('jl-lang');
+        } catch (e) {}
+        if (lang !== 'pt' && lang !== 'en') {
+          lang = (navigator.language || '').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en';
+        }
+        document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+      })();
+    </script>
+    <script type="module" src="/projetos/pontuei/pontuei.js"></script>
+  </head>
+  <body>
+    <!-- ================================================================
+       Portfolio header (same markup and CSS as the home page)
+       ================================================================ -->
+    <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="/" aria-label="João Lubawaski, início" data-i18n-label="a11y.home">
+          <!-- prettier-ignore -->
+          <span class="sig" aria-hidden="true">j<span class="x">oão </span>l<span class="x">ubawaski</span><span class="dot">.</span></span>
+        </a>
+
+        <nav class="links" aria-label="Seções" data-i18n-label="a11y.sections">
+          <a href="/#sobre" data-i18n="nav.about">Sobre</a>
+          <a href="/#experiencia" data-i18n="nav.experience">Experiência</a>
+          <a class="active" href="/#projetos" data-i18n="nav.projects">Projetos</a>
+          <a href="/#escritos" data-i18n="nav.writing">Escritos</a>
+          <a href="/#contato" data-i18n="nav.contact">Contato</a>
+        </nav>
+
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================================================================
+       .ei pages
+       ================================================================ -->
+    <div class="top">
+      <div class="wrap">
+        <a href="/projetos/pontuei/"><img src="/projetos/pontuei/assets/logo.png" alt=".ei" width="96" height="73" /></a>
+        <nav aria-label=".ei">
+          <a href="/projetos/pontuei/"><span data-only="pt">Início</span><span data-only="en">Home</span></a>
+          <a href="/projetos/pontuei/como-foi-feito/"><span data-only="pt">Como foi feito</span><span data-only="en">How it was built</span></a>
+          <a href="/projetos/pontuei/privacidade/"><span data-only="pt">Privacidade</span><span data-only="en">Privacy</span></a>
+          <a href="/projetos/pontuei/termos/"><span data-only="pt">Termos de uso</span><span data-only="en">Terms of use</span></a>
+          <a href="/projetos/pontuei/excluir-conta/" aria-current="page"><span data-only="pt">Excluir conta</span><span data-only="en">Delete account</span></a>
+        </nav>
+      </div>
+    </div>
+
+    <main class="wrap">
+      <article class="card" lang="pt-BR">
+        <p class="note" data-only="en" lang="en">
+          This page is available in Portuguese only: .ei is a Brazilian app and this is its legal text under
+          Brazil's data protection law (LGPD).
+        </p>
+        <h1>Excluir sua conta do .ei</h1>
+        <p class="meta">Aplicativo .ei (Pontuei), desenvolvido por João Lubawaski</p>
+
+        <p class="lead">Você pode excluir sua conta e os seus dados a qualquer momento, de graça.</p>
+
+        <h2>Pelo aplicativo (na hora)</h2>
+        <ol class="steps">
+          <li>Abra o .ei e entre na sua conta.</li>
+          <li>Toque no ícone de engrenagem, no canto superior direito, para abrir as <strong>Configurações</strong>.</li>
+          <li>Role até o fim e toque em <strong>Deletar conta</strong>.</li>
+          <li>Confirme. A exclusão é imediata e você sai da conta em todos os aparelhos.</li>
+        </ol>
+
+        <h2>Sem acesso ao aplicativo</h2>
+        <p>
+          Envie um e-mail para <a href="mailto:pontuei@joaolubawaski.com.br?subject=Excluir%20minha%20conta">pontuei@joaolubawaski.com.br</a>
+          com o assunto <strong>"Excluir minha conta"</strong>, a partir do e-mail cadastrado no .ei. Podemos
+          pedir uma confirmação para ter certeza de que o pedido é seu. A exclusão é feita em até 15 dias, e
+          avisamos você quando estiver concluída.
+        </p>
+
+        <h2>O que é apagado</h2>
+        <ul>
+          <li>Todas as compras registradas (transações), com valores, datas e pontos.</li>
+          <li>Todos os comprovantes anexados (fotos e PDFs), inclusive os arquivos.</li>
+          <li>Todas as notificações.</li>
+          <li>Os programas de fidelidade escolhidos e as suas preferências.</li>
+          <li>Os seus dados pessoais: nome, e-mail, vínculo com a conta Google e senha.</li>
+        </ul>
+
+        <h2>O que fica, e por quanto tempo</h2>
+        <ul>
+          <li>Um registro <strong>anonimizado</strong> da conta, sem nome, e-mail ou qualquer dado que identifique você, mantido apenas para integridade do sistema. O seu e-mail fica livre para criar uma nova conta, se quiser.</li>
+          <li>Os registros de sessão (endereço IP e identificação do aparelho) são encerrados na hora e apagados automaticamente em até 30 dias.</li>
+          <li>Registros técnicos do servidor (logs) são apagados em até 90 dias.</li>
+        </ul>
+
+        <div class="note note--warn">
+          A exclusão é <strong>definitiva</strong>: as compras e os comprovantes não podem ser recuperados
+          depois.
+        </div>
+
+        <p>
+          Mais detalhes na <a href="/projetos/pontuei/privacidade/">Política de Privacidade</a>.
+        </p>
+      </article>
+    </main>
+
+    <!-- ================================================================
+       Footer (same as the portfolio)
+       ================================================================ -->
+    <footer>
+      <div class="wrap">
+        <a class="more" href="/#projetos">
+          <span aria-hidden="true">&larr;</span>
+          <span data-only="pt">Ver outros projetos</span><span data-only="en">See other projects</span>
+        </a>
+        <p>
+          <span data-i18n="footer.before">Feito com</span>
+          <span class="heart" role="img" aria-label="amor" data-i18n-label="footer.heart"></span>
+          <span data-i18n="footer.after">(e café) por... mim!</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

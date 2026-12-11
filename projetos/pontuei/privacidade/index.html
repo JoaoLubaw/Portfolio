@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Política de Privacidade · .ei (Pontuei)</title>
+    <meta name="description" content="Como o .ei (Pontuei) coleta, usa, guarda e protege os seus dados pessoais." />
+    <link rel="canonical" href="https://joaolubawaski.com.br/projetos/pontuei/privacidade/" />
+    <meta name="theme-color" content="#ede8e8" />
+    <link rel="icon" type="image/png" href="/projetos/pontuei/assets/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Caveat:wght@700&family=Sedgwick+Ave&family=Mulish:wght@400;600;700&display=swap" />
+    <link rel="stylesheet" href="/css/sections/header.css" />
+    <link rel="stylesheet" href="/projetos/pontuei/pontuei.css" />
+
+    <!-- Same language as the portfolio, set before the first paint (pontuei.js takes over) -->
+    <script>
+      (function () {
+        var lang;
+        try {
+          lang = localStorage.getItem('jl-lang');
+        } catch (e) {}
+        if (lang !== 'pt' && lang !== 'en') {
+          lang = (navigator.language || '').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en';
+        }
+        document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+      })();
+    </script>
+    <script type="module" src="/projetos/pontuei/pontuei.js"></script>
+  </head>
+  <body>
+    <!-- ================================================================
+       Portfolio header (same markup and CSS as the home page)
+       ================================================================ -->
+    <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="/" aria-label="João Lubawaski, início" data-i18n-label="a11y.home">
+          <!-- prettier-ignore -->
+          <span class="sig" aria-hidden="true">j<span class="x">oão </span>l<span class="x">ubawaski</span><span class="dot">.</span></span>
+        </a>
+
+        <nav class="links" aria-label="Seções" data-i18n-label="a11y.sections">
+          <a href="/#sobre" data-i18n="nav.about">Sobre</a>
+          <a href="/#experiencia" data-i18n="nav.experience">Experiência</a>
+          <a class="active" href="/#projetos" data-i18n="nav.projects">Projetos</a>
+          <a href="/#escritos" data-i18n="nav.writing">Escritos</a>
+          <a href="/#contato" data-i18n="nav.contact">Contato</a>
+        </nav>
+
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================================================================
+       .ei pages
+       ================================================================ -->
+    <div class="top">
+      <div class="wrap">
+        <a href="/projetos/pontuei/"><img src="/projetos/pontuei/assets/logo.png" alt=".ei" width="96" height="73" /></a>
+        <nav aria-label=".ei">
+          <a href="/projetos/pontuei/"><span data-only="pt">Início</span><span data-only="en">Home</span></a>
+          <a href="/projetos/pontuei/como-foi-feito/"><span data-only="pt">Como foi feito</span><span data-only="en">How it was built</span></a>
+          <a href="/projetos/pontuei/privacidade/" aria-current="page"><span data-only="pt">Privacidade</span><span data-only="en">Privacy</span></a>
+          <a href="/projetos/pontuei/termos/"><span data-only="pt">Termos de uso</span><span data-only="en">Terms of use</span></a>
+          <a href="/projetos/pontuei/excluir-conta/"><span data-only="pt">Excluir conta</span><span data-only="en">Delete account</span></a>
+        </nav>
+      </div>
+    </div>
+
+    <main class="wrap">
+      <article class="card" lang="pt-BR">
+        <p class="note" data-only="en" lang="en">
+          This page is available in Portuguese only: .ei is a Brazilian app and this is its legal text under
+          Brazil's data protection law (LGPD).
+        </p>
+        <h1>Política de Privacidade</h1>
+        <p class="meta">Versão 1.0.0 · Última atualização: 10 de dezembro de 2026</p>
+
+        <p>
+          Esta política explica quais dados o aplicativo <strong>.ei (Pontuei)</strong> coleta, para que
+          eles são usados, com quem são compartilhados, por quanto tempo são guardados e como você
+          exerce os seus direitos, conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, LGPD).
+        </p>
+
+        <h2>1. Quem é o responsável</h2>
+        <p>
+          O .ei é um projeto pessoal desenvolvido e mantido por <strong>João Lubawaski</strong>, que é o
+          controlador dos dados tratados pelo aplicativo. Para qualquer assunto sobre privacidade, inclusive
+          o exercício dos seus direitos, escreva para
+          <a href="mailto:pontuei@joaolubawaski.com.br">pontuei@joaolubawaski.com.br</a>.
+        </p>
+
+        <h2>2. Quais dados coletamos</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Dado</th>
+              <th>Quando</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Conta:</strong> nome, e-mail e senha</td>
+              <td>No cadastro. A senha nunca é guardada em texto: armazenamos apenas um resumo criptográfico (hash) dela.</td>
+            </tr>
+            <tr>
+              <td><strong>Login com Google:</strong> identificador da conta Google, nome e e-mail</td>
+              <td>Se você escolher entrar com o Google. Não temos acesso à sua senha do Google.</td>
+            </tr>
+            <tr>
+              <td><strong>Compras (transações):</strong> descrição do item, loja, valor, datas de compra e de recebimento, prazo, pontos por real, pontos estimados e recebidos e situação</td>
+              <td>Quando você registra uma compra.</td>
+            </tr>
+            <tr>
+              <td><strong>Comprovantes:</strong> fotos e PDFs que você anexa a uma compra</td>
+              <td>Só os arquivos que você escolher enviar. Nas fotos, removemos os metadados (como a localização onde foram tiradas) antes de guardar.</td>
+            </tr>
+            <tr>
+              <td><strong>Programas de fidelidade</strong> escolhidos e a ordem preferida deles</td>
+              <td>Na configuração inicial e quando você reorganiza os cartões.</td>
+            </tr>
+            <tr>
+              <td><strong>Preferências:</strong> notificações por push e por e-mail, data e versão dos termos aceitos</td>
+              <td>No cadastro e nas configurações.</td>
+            </tr>
+            <tr>
+              <td><strong>Dados de sessão e do aparelho:</strong> endereço IP, identificação técnica do aplicativo/aparelho (User-Agent) e o token de notificações push</td>
+              <td>A cada login, para manter você conectado com segurança e enviar notificações.</td>
+            </tr>
+            <tr>
+              <td><strong>Registros técnicos (logs):</strong> requisições ao servidor, endereço IP e erros</td>
+              <td>Durante o uso, para segurança e para investigar falhas.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          O .ei <strong>não</strong> acessa sua localização, seus contatos, sua galeria (além dos arquivos que
+          você mesmo escolhe anexar) nem suas contas nos programas de fidelidade. O aplicativo não tem
+          anúncios e não usa ferramentas de análise ou rastreamento de terceiros.
+        </p>
+
+        <h2>3. Para que usamos os dados</h2>
+        <ul>
+          <li>Criar e manter a sua conta e permitir o login (inclusive com o Google).</li>
+          <li>Guardar as suas compras e calcular quando os pontos deveriam ser creditados.</li>
+          <li>Avisar, por notificação push e/ou e-mail, quando um prazo vence (conforme as suas preferências).</li>
+          <li>Enviar e-mails necessários ao funcionamento da conta: códigos de confirmação, de recuperação de senha e alertas de segurança.</li>
+          <li>Proteger a conta e o serviço contra acessos indevidos e abusos, e investigar falhas técnicas.</li>
+          <li>Responder aos seus pedidos e dúvidas.</li>
+        </ul>
+        <p>
+          Os dados <strong>não são vendidos</strong> nem usados para publicidade.
+        </p>
+
+        <h2>4. Bases legais</h2>
+        <ul>
+          <li><strong>Execução de contrato</strong> (art. 7º, V, da LGPD): para prestar o serviço que você contratou ao criar a conta: guardar compras, comprovantes, calcular prazos e enviar avisos.</li>
+          <li><strong>Legítimo interesse</strong> (art. 7º, IX): para segurança da conta, prevenção a fraudes e registros técnicos.</li>
+          <li><strong>Cumprimento de obrigação legal</strong> (art. 7º, II): quando a lei exigir a guarda ou o fornecimento de dados.</li>
+        </ul>
+
+        <h2>5. Com quem compartilhamos</h2>
+        <p>Usamos alguns fornecedores para operar o serviço, apenas na medida necessária:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Fornecedor</th>
+              <th>Para quê</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Google (Firebase Authentication e Firebase Cloud Messaging)</td>
+              <td>Login com o Google e entrega das notificações push.</td>
+            </tr>
+            <tr>
+              <td>Resend</td>
+              <td>Envio dos e-mails (códigos e alertas).</td>
+            </tr>
+            <tr>
+              <td>Oracle Cloud</td>
+              <td>Hospedagem do servidor, do banco de dados e dos comprovantes.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          Alguns desses fornecedores podem tratar dados fora do Brasil (por exemplo, nos Estados Unidos).
+          Nesses casos, a transferência internacional ocorre conforme o art. 33 da LGPD, com fornecedores que
+          adotam garantias de proteção de dados. Também poderemos fornecer dados quando houver ordem judicial
+          ou obrigação legal.
+        </p>
+
+        <h2>6. Por quanto tempo guardamos</h2>
+        <ul>
+          <li><strong>Enquanto a conta existir</strong>, guardamos os dados da conta, as compras, os comprovantes e as notificações.</li>
+          <li><strong>Ao excluir a conta</strong>, as compras, os comprovantes (arquivos incluídos) e as notificações são apagados na hora, e os seus dados pessoais (nome, e-mail, vínculo com o Google e senha) são anonimizados. Veja os detalhes em <a href="/projetos/pontuei/excluir-conta/">Excluir conta</a>.</li>
+          <li><strong>Sessões</strong> encerradas ou expiradas são apagadas automaticamente em até 30 dias; <strong>códigos de verificação</strong>, em até 30 dias após expirarem.</li>
+          <li><strong>Registros técnicos (logs)</strong> são mantidos por até 90 dias.</li>
+          <li>Se houver cópias de segurança, os dados nelas são removidos conforme o ciclo de rotação, em até 30 dias.</li>
+        </ul>
+
+        <h2>7. Como protegemos</h2>
+        <ul>
+          <li>Toda a comunicação entre o aplicativo e o servidor é criptografada (HTTPS).</li>
+          <li>Senhas e tokens de sessão são guardados apenas como hash.</li>
+          <li>Os comprovantes ficam em armazenamento privado e só podem ser abertos por links temporários, gerados para o dono da conta.</li>
+          <li>Os serviços internos (banco de dados, armazenamento) não ficam expostos à internet.</li>
+        </ul>
+        <p>
+          Nenhum sistema é totalmente imune a incidentes. Se ocorrer um incidente de segurança que possa causar
+          risco ou dano relevante, comunicaremos você e a Autoridade Nacional de Proteção de Dados (ANPD),
+          conforme a LGPD.
+        </p>
+
+        <h2>8. Seus direitos</h2>
+        <p>Pela LGPD (art. 18), você pode pedir, a qualquer momento:</p>
+        <ul>
+          <li>confirmação de que tratamos os seus dados e acesso a eles;</li>
+          <li>correção de dados incompletos ou desatualizados (nome e e-mail podem ser alterados no próprio app);</li>
+          <li>anonimização, bloqueio ou eliminação de dados desnecessários;</li>
+          <li>portabilidade dos dados;</li>
+          <li>eliminação dos dados e da conta (direto no app, em Configurações → Deletar conta);</li>
+          <li>informação sobre com quem os dados são compartilhados;</li>
+          <li>revisão de decisões tomadas unicamente com base em tratamento automatizado.</li>
+        </ul>
+        <p>
+          Envie o pedido para <a href="mailto:pontuei@joaolubawaski.com.br">pontuei@joaolubawaski.com.br</a>,
+          de preferência a partir do e-mail cadastrado. Responderemos em até 15 dias. Você também pode
+          apresentar reclamação à ANPD (<a href="https://www.gov.br/anpd">gov.br/anpd</a>).
+        </p>
+
+        <h2>9. Crianças e adolescentes</h2>
+        <p>
+          O .ei é destinado a maiores de 18 anos e não coleta intencionalmente dados de crianças ou
+          adolescentes. Se você souber de uma conta criada por menor de idade, avise-nos para que ela seja
+          excluída.
+        </p>
+
+        <h2>10. Mudanças nesta política</h2>
+        <p>
+          Esta política pode ser atualizada. A versão e a data ficam no topo desta página. Quando a mudança
+          for relevante, avisaremos pelo aplicativo ou por e-mail antes de ela valer.
+        </p>
+      </article>
+    </main>
+
+    <!-- ================================================================
+       Footer (same as the portfolio)
+       ================================================================ -->
+    <footer>
+      <div class="wrap">
+        <a class="more" href="/#projetos">
+          <span aria-hidden="true">&larr;</span>
+          <span data-only="pt">Ver outros projetos</span><span data-only="en">See other projects</span>
+        </a>
+        <p>
+          <span data-i18n="footer.before">Feito com</span>
+          <span class="heart" role="img" aria-label="amor" data-i18n-label="footer.heart"></span>
+          <span data-i18n="footer.after">(e café) por... mim!</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

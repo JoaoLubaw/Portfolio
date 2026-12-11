@@ -3,6 +3,7 @@
  *
  *  - category: 'personal' or 'course' (used by the filter)
  *  - tag:      short badge on the card (optional)
+ *  - details:  URL of the project's own page (optional; shown as the main link)
  *  - live:     URL of the live site (optional)
  */
 export const projects = [
@@ -30,7 +31,7 @@ export const projects = [
   },
   {
     category: 'personal',
-    name: '.Ei',
+    name: '.ei',
     desc: {
       pt: 'Acompanha os pontos de programas de fidelidade e avisa quando eles atrasam.',
       en: 'Tracks loyalty-program points and warns you when they are late.',
@@ -49,6 +50,7 @@ export const projects = [
     },
     stack: ['ASP.NET Core', '.NET MAUI', 'PostgreSQL', 'Firebase'],
     code: 'https://github.com/JoaoLubaw/.ei',
+    details: '/projetos/pontuei/',
   },
   {
     category: 'personal',

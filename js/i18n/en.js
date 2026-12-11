@@ -56,6 +56,7 @@ export default {
   'projects.filter.all': 'All',
   'projects.filter.personal': 'Personal',
   'projects.filter.course': 'Courses & academic',
+  'projects.details': 'More details',
   'projects.code': 'Code',
   'projects.live': 'Live',
 
@@ -74,6 +75,8 @@ export default {
   'contact.title': 'Let’s talk!',
   'contact.text': 'Always open to opportunities. You can reach me by email, LinkedIn or WhatsApp.',
   'contact.location': 'Location',
+  'contact.whatsappUrl':
+    'https://wa.me/5519990333976?text=Hi%2C%20Jo%C3%A3o%21%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk.',
   'footer.before': 'Made with',
   'footer.heart': 'love',
   'footer.after': '(and coffee) by... me!',
