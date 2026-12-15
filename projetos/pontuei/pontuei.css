@@ -381,7 +381,7 @@ th {
   font-size: 15px;
 }
 
-/* Download: APK button + "coming soon to Google Play" badge */
+/* Download: Google Play closed-test button + APK button, then the status badge */
 .get {
   display: flex;
   flex-wrap: wrap;

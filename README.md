@@ -1,4 +1,4 @@
-# Portfólio — João Lubawaski
+# Portfólio João Lubawaski
 
 Site pessoal estático (HTML, CSS e JavaScript puros, sem etapa de build), bilíngue (PT/EN).
 
